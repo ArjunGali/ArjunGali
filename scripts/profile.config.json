@@ -1,0 +1,16 @@
+{
+  "username": "ArjunGali",
+  "name": "Arjun",
+  "role": "AI/ML developer and game developer",
+  "tagline": "Building RAG applications, useful tools and interactive experiences.",
+  "status": "Building and sharing work in public",
+  "roleFit": "AI/ML · Game development",
+  "closing": "Open to thoughtful teams, ambitious products, and useful engineering work.",
+  "featured": ["KnowledgePilot", "Techgraph", "Musicano", "Imposter"],
+  "descriptions": {
+    "KnowledgePilot": "AI-powered knowledge assistant built on retrieval-augmented generation (LangChain, Qdrant, OpenRouter).",
+    "Techgraph": "Graph-database explorer for tech relationships and career paths.",
+    "Musicano": "AI music app concept: mood-based playlists and a conversational assistant.",
+    "Imposter": "Pass-the-phone social deduction party game."
+  }
+}

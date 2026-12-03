@@ -9,7 +9,7 @@
 
 </div>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 <table>
 <tr>
@@ -44,7 +44,7 @@ OBJECTIVE / MAKE IDEAS REAL
 </tr>
 </table>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 ## `02` — FEATURED PROJECTS
 
@@ -96,7 +96,7 @@ An experimental AI project exploring retrieval-augmented responses and knowledge
 </tr>
 </table>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 ## `03` — TWO WORLDS. ONE BUILDER.
 
@@ -129,13 +129,13 @@ An experimental AI project exploring retrieval-augmented responses and knowledge
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,js,nodejs,express,git,github,unreal,blender&theme=dark" alt="Technology icons"/>
+<img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/tech-marquee.svg" width="100%" alt="Technology icons: Python, C++, C, JavaScript, Node.js, Express, Git, GitHub, Unreal Engine, Blender"/>
 
 <sub>Tools and learning areas; proficiency varies by technology.</sub>
 
 </div>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 ## `04` — THE BUILD LOG
 
@@ -155,13 +155,13 @@ An experimental AI project exploring retrieval-augmented responses and knowledge
 
 *This is a learning direction, not a dated employment timeline.*
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 ## `05` — BEYOND CODE
 
 Books, cooking and baking, art and crafts, music, dancing, movies, and exploring new things all feed the creative side of how I build.
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 ## `06` — GITHUB TELEMETRY
 
@@ -177,7 +177,7 @@ Books, cooking and baking, art and crafts, music, dancing, movies, and exploring
 
 </div>
 
----
+<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
 
 <div align="center">
 

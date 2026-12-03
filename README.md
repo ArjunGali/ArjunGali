@@ -1,193 +1,162 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/noir-nexus-banner.svg" width="100%" alt="Arjun Gali — Noir Nexus banner"/>
+<img src="https://www.gitskins.com/api/readme-reference/hero?username=arjungali&theme=neon&role=Frontend%20or%20full-stack%20engineer&location=Building%20from%20the%20open%20web&v=readme-reference-2" width="100%" alt="Arjun profile banner" />
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2400&pause=650&color=FF365C&center=true&vCenter=true&width=760&height=45&lines=INTELLIGENCE+MEETS+IMAGINATION;AI%2FML+%C3%97+GAME+DEVELOPMENT;BUILDING+SYSTEMS.+CRAFTING+WORLDS.;LEARN.+BUILD.+ITERATE._" alt="Animated developer identity"/>
+<br/>
 
-<a href="https://github.com/ArjunGali"><img src="https://img.shields.io/badge/GITHUB-ARJUNGALI-ff365c?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="https://github.com/ArjunGali?tab=repositories"><img src="https://img.shields.io/badge/PROJECT_ARCHIVE-c99b58?style=for-the-badge&logo=github&logoColor=120d0b" alt="Project archive"/></a>
+<a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=Orbitron&weight=600&size=26&pause=900&color=7DF9FF&center=true&vCenter=true&width=900&height=66&lines=Frontend%20or%20full-stack%20engineer;Frontend%20or%20full-stack%20engineer;Building%20with%20TypeScript%20%C2%B7%20JavaScript%20%C2%B7%20CSS;Always%20coding%20%C2%B7%20learning%20%C2%B7%20shipping%20%F0%9F%9A%80" alt="" /></a>
 
-</div>
+<br/>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
-
-<table>
-<tr>
-<td width="62%" valign="top">
-
-## `01` — WHO AM I?
-
-I'm Arjun — an aspiring AI/ML developer with a background in game development. I enjoy building intelligent applications, experimenting with retrieval-augmented generation, and creating interactive digital experiences.
-
-**CURRENT QUESTS**
-- Exploring AI, ML and data science
-- Building RAG applications and useful tools
-- Developing with Unreal Engine
-- Learning Python, SQL and stronger engineering fundamentals
-- Turning ideas into working projects
-
-</td>
-<td width="38%" valign="top">
-
-<img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/noir-nexus-avatar.svg" width="100%" alt="Arjun EXE custom avatar"/>
-
-### `SYSTEM STATUS`
-
-```text
-IDENTITY  / ARJUN GALI
-FOCUS     / AI + CREATIVE TECH
-MODE      / LEARN / BUILD / ITERATE
-OBJECTIVE / MAKE IDEAS REAL
-```
-
-</td>
-</tr>
-</table>
-
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
-
-## `02` — FEATURED PROJECTS
-
-<table>
-<tr>
-<td colspan="2" valign="top">
-
-<img src="https://img.shields.io/badge/FLAGSHIP-001-ff365c?style=flat-square&labelColor=120d0b" alt="Flagship project"/>
-
-### ◈ KnowledgePilot
-
-**An AI-powered knowledge assistant.**
-
-A retrieval-augmented generation project using language models and supplied knowledge sources to help answer questions grounded in retrieved information.
-
-`LangChain` · `Qdrant` · `OpenRouter` · `Vite`
-
-[![Open KnowledgePilot](https://img.shields.io/badge/OPEN_REPOSITORY-ff365c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArjunGali/KnowledgePilot)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/EXPERIMENT-002-b45ae8?style=flat-square&labelColor=120d0b" alt="Experiment 002"/>
-
-### ◈ Musicano
-
-An AI-powered music app concept exploring mood-based playlists, personalized discovery, and a conversational music assistant.
-
-`MUSIC` · `AI CONCEPT` · `PRODUCT DESIGN`
-
-[Explore Musicano ↗](https://github.com/ArjunGali/Musicano)
-
-</td>
-<td width="50%" valign="top">
-
-<img src="https://img.shields.io/badge/EXPERIMENT-003-48d9d0?style=flat-square&labelColor=120d0b" alt="Experiment 003"/>
-
-### ◈ RAG Agent
-
-An experimental AI project exploring retrieval-augmented responses and knowledge-grounded assistance.
-
-`RAG` · `LLMs` · `AI WORKFLOWS`
-
-[Explore RAG Agent ↗](https://github.com/ArjunGali/RAG-Agent)
-
-</td>
-</tr>
-</table>
-
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
-
-## `03` — TWO WORLDS. ONE BUILDER.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### ◈ THE THINKING MACHINE
-
-**AI / ML**
-- Machine learning fundamentals
-- RAG, embeddings and vector search
-- LLM-powered applications
-- Python and data workflows
-
-</td>
-<td width="50%" valign="top">
-
-### ◈ THE CREATIVE ENGINE
-
-**GAME DEVELOPMENT**
-- Unreal Engine
-- Blender and 3D modeling
-- Environment creation
-- Interactive experiences
-
-</td>
-</tr>
-</table>
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/tech-marquee.svg" width="100%" alt="Technology icons: Python, C++, C, JavaScript, Node.js, Express, Git, GitHub, Unreal Engine, Blender"/>
-
-<sub>Tools and learning areas; proficiency varies by technology.</sub>
-
-</div>
-
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
-
-## `04` — THE BUILD LOG
-
-```text
-[01] GAME DEVELOPMENT
-     Unreal Engine / 3D / Creative tools
-
-[02] AI EXPERIMENTATION
-     RAG / LLMs / Vector search
-
-[03] ENGINEERING FUNDAMENTALS
-     Python / SQL / Problem solving
-
-[04] NEXT CHAPTER
-     Deeper ML / Better projects / Real-world applications
-```
-
-*This is a learning direction, not a dated employment timeline.*
-
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
-
-## `05` — BEYOND CODE
-
-Books, cooking and baking, art and crafts, music, dancing, movies, and exploring new things all feed the creative side of how I build.
-
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
-
-## `06` — GITHUB TELEMETRY
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=ArjunGali&show_icons=true&hide_border=true&bg_color=120d0b&title_color=c99b58&icon_color=ff365c&text_color=e8dccb" alt="GitHub statistics"/>
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ArjunGali&layout=compact&hide_border=true&bg_color=120d0b&title_color=ff365c&text_color=e8dccb&langs_count=6" alt="Most-used languages"/>
+<a href="https://github.com/arjungali"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;labelColor=0d1117" alt="GitHub" /></a>
 
 <br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ArjunGali&bg_color=120d0b&color=c99b58&line=ff365c&point=48d9d0&area=true&hide_border=true&custom_title=THE%20BUILD%20SIGNAL" alt="GitHub contribution activity"/>
+<img src="https://img.shields.io/badge/Profile_views-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Profile views" /> <img src="https://img.shields.io/badge/0_followers-00FFA3?style=for-the-badge&amp;labelColor=0d1117" alt="0 followers" />
 
 </div>
 
-<p align="center"><img src="https://raw.githubusercontent.com/ArjunGali/ArjunGali/main/assets/divider.svg" width="100%" alt=""/></p>
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## ⚡ whoami
+
+```typescript
+const arjungali: Developer = {
+  name:      "Arjun",
+  role:      "Frontend or full-stack engineer",
+  location:  "Building from the open web",
+  currently: "building in public",
+  stack:     ["TypeScript", "JavaScript", "CSS", "HTML", "Dockerfile", "Kotlin"],
+  mantra:    "Make useful things, then make them delightful 🚀",
+};
+```
+
+> Frontend or full-stack engineer
+> 
+> **Collaborations welcome when they are meaningful 🤝**
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## ⚔️ Tech Arsenal
 
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=17&duration=2600&pause=700&color=C99B58&center=true&vCenter=true&width=700&height=45&lines=SAME+KID.+BIGGER+DREAMS.;BUILD+THINGS+THAT+FEEL+ALIVE.;MORE+EXPERIMENTS+COMING+SOON._" alt="Closing animation"/>
+<img src="https://skillicons.dev/icons?i=typescript%2Cjavascript%2Ccss%2Chtml%2Cdocker%2Ckotlin&perline=8&theme=dark" alt="Tech stack" />
 
-### I DON'T JUST WANT TO USE TECHNOLOGY.
-### I WANT TO UNDERSTAND IT, BUILD IT, AND MAKE IT MATTER.
+<br/><br/>
 
-[![Explore my work](https://img.shields.io/badge/EXPLORE_MY_WORK-ff365c?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ArjunGali)
+**🧠 AI / ML &nbsp;·&nbsp; ⚙️ Automation**
 
-<sub>ARJUN.EXE // END OF TRANSMISSION // STILL BUILDING</sub>
+<img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&amp;labelColor=0d1117" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-f1e05a?style=for-the-badge&amp;labelColor=0d1117" alt="JavaScript" /> <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&amp;labelColor=0d1117" alt="CSS" /> <img src="https://img.shields.io/badge/HTML-e34c26?style=for-the-badge&amp;labelColor=0d1117" alt="HTML" /> <img src="https://img.shields.io/badge/Dockerfile-384d54?style=for-the-badge&amp;labelColor=0d1117" alt="Dockerfile" /> <img src="https://img.shields.io/badge/Kotlin-A97BFF?style=for-the-badge&amp;labelColor=0d1117" alt="Kotlin" /> <img src="https://img.shields.io/badge/Batchfile-C1F12E?style=for-the-badge&amp;labelColor=0d1117" alt="Batchfile" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🌌 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**ArjunGali**
+
+A featured build from this profile.
+
+`Open source` · `0 stars`
+
+<a href="https://github.com/ArjunGali/ArjunGali"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**PGDesk**
+
+A professional PG management app for managing tenants, rooms, rent, and related records efficiently.
+
+`TypeScript` · `0 stars`
+
+<a href="https://github.com/ArjunGali/PGDesk"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**Techgraph**
+
+A featured build from this profile.
+
+`JavaScript` · `0 stars`
+
+<a href="https://github.com/ArjunGali/Techgraph"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**Imposter**
+
+A featured build from this profile.
+
+`JavaScript` · `0 stars`
+
+<a href="https://github.com/ArjunGali/Imposter"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>More work samples</b> &nbsp;<i>(click to expand)</i></summary>
+
+<br/>
+
+- **KnowledgePilot** — Agentic AI Knowledge Assistant built using LangChain, OpenRouter and Qdrant. · <a href="https://github.com/ArjunGali/KnowledgePilot"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+- **Musicano** — Musicano is an AI-powered music streaming platform that delivers personalized music recommendations, AI-assisted playlist creation, and an intelligent music companion. The project focuses on building a modern, scalable, and user-centric music experience using AI technologies.  🚧 Currently under active development. · <a href="https://github.com/ArjunGali/Musicano"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&amp;labelColor=0d1117" alt="Code" /></a>
+
+</details>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://www.gitskins.com/api/section/stats?username=arjungali&theme=neon&v=neon-circuit-stats-1" width="100%" alt="GitHub stats" />
+
+<br/>
+
+<img src="https://www.gitskins.com/api/section/heatmap?username=arjungali&theme=neon&style=aura" width="100%" alt="Contribution activity" />
+
+</div>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=arjungali&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F299014157%3Fu%3Dd8518a703dc421701752c7791a10df889da32577%26v%3D4" alt="arjungali heatmap visual" />
+</p>
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+## 🏆 Beyond the Code
+
+* 🧠 **Profile signal:** 24 contributions in the last year
+* 🚀 **Builder energy:** 6 public repositories
+* ⭐ **Community signal:** 0 stars across featured work
+* 🗣️ **Open to:** interesting collaborations and useful products
+
+<div align="center"><img src="https://www.gitskins.com/api/readme-reference/divider?username=arjungali&theme=neon&v=readme-reference-2" width="100%" alt="Section divider" /></div>
+
+<div align="center">
+
+## 🤝 Let's Build Something Meaningful
+
+I build useful software and enjoy turning ambitious ideas into working products.
+
+<a href="https://github.com/arjungali"><img src="https://img.shields.io/badge/Start_a_conversation-7B5CFF?style=for-the-badge&amp;labelColor=0d1117" alt="Start a conversation" /></a>
+
+<br/><br/>
+
+***⭐ From [Arjun](https://github.com/arjungali) · built with code, AI & a little chaos 😈***
 
 </div>

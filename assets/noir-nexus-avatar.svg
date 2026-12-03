@@ -9,5 +9,5 @@
 <path d="M147 167L181 158M220 158L251 167" stroke="#181016" stroke-width="7" stroke-linecap="round"/><path d="M190 199L210 204L199 216" fill="none" stroke="#713d31" stroke-width="4"/><path d="M174 226Q202 242 230 220L222 239L201 250L180 239Z" fill="#211217" stroke="#c99b58" stroke-width="2"/>
 <path d="M151 185Q165 200 184 190M218 190Q238 200 251 182" fill="none" stroke="#211217" stroke-width="4"/>
 </g>
-<circle cx="200" cy="200" r="180" fill="none" stroke="#c99b58" stroke-width="4"/><path d="M40 42H118M40 42V120M360 280V358H282" fill="none" stroke="#ff365c" stroke-width="5"/>
+<circle cx="200" cy="200" r="180" fill="none" stroke="#c99b58" stroke-width="4"/><circle cx="200" cy="200" r="188" fill="none" stroke="#ff365c" stroke-width="2" opacity=".6"><animate attributeName="r" values="184;196;184" dur="4s" repeatCount="indefinite"/><animate attributeName="opacity" values=".7;0;.7" dur="4s" repeatCount="indefinite"/></circle><circle cx="200" cy="200" r="180" fill="none" stroke="#f2d59a" stroke-width="4" stroke-dasharray="40 1090" stroke-linecap="round"><animateTransform attributeName="transform" type="rotate" from="0 200 200" to="360 200 200" dur="9s" repeatCount="indefinite"/></circle><path d="M40 42H118M40 42V120M360 280V358H282" fill="none" stroke="#ff365c" stroke-width="5"/>
 </svg>

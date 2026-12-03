@@ -12,5 +12,9 @@
     "Techgraph",
     "Imposter"
   ],
-  "descriptions": {}
+  "descriptions": {
+    "ArjunGali": "Animated GitHub profile: cards rebuilt daily from live data.",
+    "Techgraph": "Graph-database explorer for tech relationships and career paths.",
+    "Imposter": "Pass-the-phone social deduction party game."
+  }
 }

@@ -141,7 +141,7 @@ function statsSVG(d) {
       `<text x="${f(x + 21)}" y="123" font-family="${SANS}" font-size="12.5" font-weight="800" letter-spacing="1.6" fill="#a1a9b6">${label}</text>` +
       `<text x="${f(x + 21)}" y="166" font-family="${SANS}" font-size="35" font-weight="800" fill="${col}">${v}</text>` +
       `<rect x="${f(x + 21)}" y="186" width="${barW}" height="8" rx="4" fill="#202328"/>` +
-      `<rect x="${f(x + 21)}" y="186" width="0" height="8" rx="4" fill="${col}"><animate attributeName="width" from="0" to="${f(barW * fill)}" dur="1.1s" begin="${f(i * .12)}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/></rect>`;
+      `<rect x="${f(x + 21)}" y="186" width="0" height="8" rx="4" fill="${col}"><animate attributeName="width" from="0" to="${f(barW * fill)}" dur="1.1s" begin="${f(i * .12)}s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines=".2 .8 .2 1"/><animate attributeName="opacity" values="1;.55;1" dur="2.6s" begin="${f(1.4 + i * .2)}s" repeatCount="indefinite"/></rect>`;
   });
   return frame(860, 260, 'Profile signal: stars, contributions, repositories, followers', body);
 }
@@ -263,6 +263,7 @@ function headerSVG(d, avatarB64) {
     `<path d="M338 84Q500 50 690 80" fill="none" stroke="#3b82c4" stroke-opacity=".35" stroke-width="1.2"/>` +
     `<path d="M338 84Q500 50 690 80" pathLength="1" fill="none" stroke="#9fd0ff" stroke-width="1.8" stroke-linecap="round" stroke-dasharray=".07 .93"><animate attributeName="stroke-dashoffset" from="0" to="-1" dur="3.6s" repeatCount="indefinite"/></path>` +
     `<text x="191" y="138" font-family="${SANS}" font-size="50" font-weight="800" fill="#f4f7fb" letter-spacing="-.8">${esc(d.user.name || cfg.name)}</text>` +
+    `<rect x="${f(196 + (d.user.name || cfg.name).length * 27.5)}" y="107" width="5" height="34" rx="2" fill="#4f9dff"><animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite" calcMode="discrete"/></rect>` +
     `<text x="192" y="163" font-family="${SANS}" font-size="16" fill="#a9b3c1">${esc(tag)}</text>` + pills;
   return frame(860, 232, `${cfg.name} on GitHub`, body);
 }
@@ -333,7 +334,9 @@ function gameSVG(d) {
     `<circle cx="0" cy="-5" r="4" fill="#dff1ff"/>` +
     `<path d="M-4 18H4L0 31Z" fill="#fb923c"><animate attributeName="opacity" values=".55;1;.55" dur=".22s" repeatCount="indefinite"/></path>` +
     `</g></g>`;
-  const body = grid + layer + fx + bullets + ship;
+  const hud = `<text x="${gx}" y="${f(shipY + 30)}" font-family="${MONO}" font-size="12" font-weight="800" letter-spacing="2" fill="#4ade80">SCORE ${String(d.contributions.total).padStart(3, '0')}</text>` +
+    `<text x="${f(gx + COLS * pitch - 3)}" y="${f(shipY + 30)}" text-anchor="end" font-family="${MONO}" font-size="12" fill="#7d8794">${d.contributions.activeDays} active days · ${tg.length ? 'wave ' + n : 'ready'}<tspan fill="#4ade80">_<animate attributeName="opacity" values="1;0;1" dur="1.2s" repeatCount="indefinite" calcMode="discrete"/></tspan></text>`;
+  const body = grid + layer + fx + bullets + ship + hud;
   return frame(W, shipY + 48, 'Contribution game: a ship shoots your contribution days', body, false);
 }
 
